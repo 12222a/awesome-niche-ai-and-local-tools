@@ -169,6 +169,7 @@ Full searchable directory with `Free` / `Open source` / `Free tier` filters: **[
 
 ### audio (81 links)
 
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - **[undefined](https://ezgif.com/wav-to-mp3)** (`free`) — undefined
 - **[undefined](https://ezgif.com/m4a-to-mp3)** (`free`) — undefined
 - **[undefined](https://ezgif.com/mp3-to-wav)** (`free`) — undefined
